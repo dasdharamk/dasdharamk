@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I’m Dharmesh Kumar 👋</h1>
+<h1 align="center">Hi, I’m Dharam Kumar Das 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=Web+Development%3BHTML+%7C+CSS+%7C+JavaScript%3BPython+%7C+Git+%7C+GitHub&amp;color=2563EB&amp;size=23&amp;width=440&amp;height=55&amp;center=true&amp;vCenter=true&amp;duration=2800&amp;pause=1100" alt="Web Development · HTML, CSS, JavaScript · Python, Git, GitHub">
